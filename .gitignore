@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+/artifacts/
+TestResults/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+
+# Local Agent / IDE assistant metadata
+/AGENTS.md
+/agent.md
+/.serena/
+/.codex/

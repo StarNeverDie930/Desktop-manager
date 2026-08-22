@@ -1,0 +1,12 @@
+{
+  "id": "com.windesktopmanager.shortcuts",
+  "name": "快捷启动",
+  "version": "0.1.0",
+  "apiVersion": "0.1",
+  "entryAssembly": "WinDesktopManager.Plugin.Shortcuts.dll",
+  "entryType": "WinDesktopManager.Plugin.Shortcuts.ShortcutsPlugin",
+  "minHostVersion": "0.1.0",
+  "capabilities": ["cards", "shortcuts"],
+  "extensions": ["card"]
+}
+

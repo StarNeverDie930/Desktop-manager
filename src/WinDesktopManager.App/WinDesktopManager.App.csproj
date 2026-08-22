@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WinDesktopManager.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <UseWinUI>true</UseWinUI>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <Platforms>x64</Platforms>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../WinDesktopManager.Kernel/WinDesktopManager.Kernel.csproj" />
+    <ProjectReference Include="../WinDesktopManager.Platform.Windows/WinDesktopManager.Platform.Windows.csproj" />
+    <ProjectReference Include="../WinDesktopManager.Plugin.Runtime/WinDesktopManager.Plugin.Runtime.csproj" />
+    <ProjectReference Include="../../plugins/WinDesktopManager.Plugin.Clock/WinDesktopManager.Plugin.Clock.csproj" />
+    <ProjectReference Include="../../plugins/WinDesktopManager.Plugin.Shortcuts/WinDesktopManager.Plugin.Shortcuts.csproj" />
+    <ProjectReference Include="../../plugins/WinDesktopManager.Plugin.Wallpaper/WinDesktopManager.Plugin.Wallpaper.csproj" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="H.NotifyIcon.WinUI" />
+    <PackageReference Include="Microsoft.Data.Sqlite" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Logging" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools.WinApp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\**\*" />
+    <Manifest Include="$(ApplicationManifest)" />
+  </ItemGroup>
+</Project>

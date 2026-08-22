@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../WinDesktopManager.Plugin.Abstractions/WinDesktopManager.Plugin.Abstractions.csproj" />
+  </ItemGroup>
+</Project>
+

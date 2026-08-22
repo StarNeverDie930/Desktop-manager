@@ -1,0 +1,12 @@
+{
+  "id": "com.example.hello",
+  "name": "Hello Card",
+  "version": "0.1.0",
+  "apiVersion": "0.1",
+  "entryAssembly": "HelloCardPlugin.dll",
+  "entryType": "HelloCardPlugin.HelloPlugin",
+  "minHostVersion": "0.1.0",
+  "capabilities": ["cards"],
+  "extensions": ["card"]
+}
+

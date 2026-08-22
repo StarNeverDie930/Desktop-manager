@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WinDesktopManager.App/WinDesktopManager.App.csproj" />
+    <Project Path="src/WinDesktopManager.Kernel/WinDesktopManager.Kernel.csproj" />
+    <Project Path="src/WinDesktopManager.Platform.Windows/WinDesktopManager.Platform.Windows.csproj" />
+    <Project Path="src/WinDesktopManager.Plugin.Abstractions/WinDesktopManager.Plugin.Abstractions.csproj" />
+    <Project Path="src/WinDesktopManager.Plugin.Runtime/WinDesktopManager.Plugin.Runtime.csproj" />
+  </Folder>
+  <Folder Name="/plugins/">
+    <Project Path="plugins/WinDesktopManager.Plugin.Clock/WinDesktopManager.Plugin.Clock.csproj" />
+    <Project Path="plugins/WinDesktopManager.Plugin.Shortcuts/WinDesktopManager.Plugin.Shortcuts.csproj" />
+    <Project Path="plugins/WinDesktopManager.Plugin.Wallpaper/WinDesktopManager.Plugin.Wallpaper.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WinDesktopManager.UnitTests/WinDesktopManager.UnitTests.csproj" />
+    <Project Path="tests/WinDesktopManager.IntegrationTests/WinDesktopManager.IntegrationTests.csproj" />
+    <Project Path="tests/WinDesktopManager.PluginContractTests/WinDesktopManager.PluginContractTests.csproj" />
+    <Project Path="tests/WinDesktopManager.UiTests/WinDesktopManager.UiTests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/HelloCardPlugin/HelloCardPlugin.csproj" />
+  </Folder>
+</Solution>
+

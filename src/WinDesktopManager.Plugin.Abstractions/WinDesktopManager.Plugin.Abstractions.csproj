@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Stable, UI-independent plugin contracts for WinDesktopManager.</Description>
+  </PropertyGroup>
+</Project>
+

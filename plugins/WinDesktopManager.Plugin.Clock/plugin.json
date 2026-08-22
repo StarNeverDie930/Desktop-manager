@@ -1,0 +1,12 @@
+{
+  "id": "com.windesktopmanager.clock",
+  "name": "时间与日期",
+  "version": "0.1.0",
+  "apiVersion": "0.1",
+  "entryAssembly": "WinDesktopManager.Plugin.Clock.dll",
+  "entryType": "WinDesktopManager.Plugin.Clock.ClockPlugin",
+  "minHostVersion": "0.1.0",
+  "capabilities": ["cards"],
+  "extensions": ["card"]
+}
+

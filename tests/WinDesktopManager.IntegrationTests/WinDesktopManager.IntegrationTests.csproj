@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><IsTestProject>true</IsTestProject><IsPackable>false</IsPackable><UseWindowsForms>true</UseWindowsForms></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MSTest" />
+    <ProjectReference Include="../../src/WinDesktopManager.Platform.Windows/WinDesktopManager.Platform.Windows.csproj" />
+    <ProjectReference Include="../../src/WinDesktopManager.Plugin.Runtime/WinDesktopManager.Plugin.Runtime.csproj" />
+  </ItemGroup>
+</Project>

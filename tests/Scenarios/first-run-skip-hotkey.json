@@ -1,0 +1,6 @@
+{
+  "name": "first-run-skip-hotkey",
+  "initialState": { "onboardingComplete": false, "hotkey": null },
+  "expected": { "trayAvailable": true, "dashboardCanOpenFromTray": true }
+}
+

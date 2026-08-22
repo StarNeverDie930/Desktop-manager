@@ -1,0 +1,11 @@
+{
+  "id": "com.windesktopmanager.wallpaper",
+  "name": "壁纸",
+  "version": "0.1.0",
+  "apiVersion": "0.1",
+  "entryAssembly": "WinDesktopManager.Plugin.Wallpaper.dll",
+  "entryType": "WinDesktopManager.Plugin.Wallpaper.WallpaperPlugin",
+  "minHostVersion": "0.1.0",
+  "capabilities": ["cards", "wallpaper"],
+  "extensions": ["card"]
+}

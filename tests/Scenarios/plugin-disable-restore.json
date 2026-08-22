@@ -1,0 +1,5 @@
+{
+  "name": "plugin-disable-restore",
+  "initialState": { "pluginId": "com.windesktopmanager.clock", "enabled": true },
+  "expected": { "cardDormantWhenDisabled": true, "layoutRestoredWhenEnabled": true }
+}
