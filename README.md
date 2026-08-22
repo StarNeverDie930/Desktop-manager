@@ -23,7 +23,5 @@ WinDesktopManager 是面向 Windows 11 24H2+ 的桌面美化与卡片管理器�
 dotnet restore WinDesktopManager.slnx
 dotnet build WinDesktopManager.slnx -c Debug
 dotnet test WinDesktopManager.slnx -c Debug --no-build
-dotnet run --project src/WinDesktopManager.App/WinDesktopManager.App.csproj
+./scripts/run-demo.ps1
 ```
-
-Agent 在开始修改前必须阅读 [AGENTS.md](AGENTS.md)。
